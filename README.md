@@ -4,11 +4,33 @@
 
 To generate a new project from this archetype, type:
 
-mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-archetype -DarchetypeVersion=1.4
+mvn archetype:generate \
+    -DinteractiveMode=false \
+    -DarchetypeGroupId=work.guigen.archetype \
+    -DarchetypeArtifactId=guigen-spring-boot-web-archetype \
+    -DarchetypeVersion=1.0.0  \
+    -DgroupId=work.guigen.example  \
+    -DartifactId=spring-boot-archetype-example  \
+    -Dversion=1.0-SNAPSHOT
+
+## Develop
+
+### Install the plugin locally
+
+    mvn clean install
+
+### Deploy the lib to the remote repository
+
+    mvn clean deploy
+
+#### References
+
++ https://packages.aliyun.com/repos/2182069-release-WahyBy/guide
 
 ## References
 
 [maven-archetype-archetype](https://maven.apache.org/archetypes/maven-archetype-archetype/index.html)
+[maven-archetype-plugin](https://maven.apache.org/archetype/maven-archetype-plugin/index.html)
 
 ### Reference Instructions
 
@@ -21,3 +43,8 @@ which will generate a spring-boot project.
 In another word,
 maven-archetype-archetype generates archetype-project,
 and archetype-project generates application project.
+
+#### maven-archetype-plugin
+
+Help you how to write the files in the `archetype-resources` and `META-INF.maven`
+

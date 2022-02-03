@@ -8,6 +8,10 @@ pom.xml中增加注释的mysql和mybatis
 
 ## 1.0.2
 
+pom.xml中添加spring-boot-maven-plugin
+
+## 1.0.3
+
 Add .gitignore and README.md into the example-project.
 
 ### References 

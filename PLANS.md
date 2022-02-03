@@ -4,6 +4,10 @@
 
 ## 1.0.1
 
+pom.xml中增加注释的mysql和mybatis
+
+## 1.0.2
+
 Add .gitignore and README.md into the example-project.
 
 ### References 

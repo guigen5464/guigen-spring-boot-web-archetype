@@ -12,6 +12,10 @@ pom.xml中添加spring-boot-maven-plugin
 
 ## 1.0.3
 
+在pom.xml中添加slf4j-api和slf4j-core的依赖
+
+## 1.0.3
+
 Add .gitignore and README.md into the example-project.
 
 ### References 

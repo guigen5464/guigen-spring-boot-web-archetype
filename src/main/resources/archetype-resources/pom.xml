@@ -53,6 +53,11 @@
   </dependencyManagement>
 
   <repositories>
+    <repository>
+      <id>nexus</id>
+      <name>nexus</name>
+      <url>http://nexus.guigen.work/repository/maven-public/</url>
+    </repository>
     <!--        https://developer.aliyun.com/mvn/guide-->
     <repository>
       <id>aliyunmaven</id>

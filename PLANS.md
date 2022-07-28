@@ -10,6 +10,10 @@ pom.xml中增加注释的mysql和mybatis（未实现？）
 
 添加注释过的guigen项目模块的依赖，升级spring版本
 
+## 1.0.3
+
+添加Dockerfile？
+
 ## 1.1.0
 
 pom.xml中添加spring-boot-maven-plugin

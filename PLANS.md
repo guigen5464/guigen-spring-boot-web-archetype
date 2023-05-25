@@ -12,6 +12,12 @@ pom.xml中增加注释的mysql和mybatis（未实现？）
 
 ## 1.0.3
 
+升级基础依赖版本，包括spring、lombok、junit。
+
+<!--
+
+## 1.0.3
+
 添加Dockerfile？
 
 ## 1.1.0
@@ -25,6 +31,8 @@ pom.xml中添加spring-boot-maven-plugin
 ## 1.1.2
 
 Add .gitignore and README.md into the example-project.
+
+-->
 
 ### References 
 

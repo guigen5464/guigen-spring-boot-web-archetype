@@ -36,6 +36,7 @@ mvn archetype:generate \
 
 [maven-archetype-archetype](https://maven.apache.org/archetypes/maven-archetype-archetype/index.html)
 [maven-archetype-plugin](https://maven.apache.org/archetype/maven-archetype-plugin/index.html)
+[maven-assembly-configuration-file](https://maven.apache.org/components/plugins-archives/maven-assembly-plugin-LATEST/assembly-component.html)
 
 ### Reference Instructions
 

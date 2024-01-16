@@ -14,6 +14,10 @@ pom.xml中增加注释的mysql和mybatis（未实现？）
 
 升级基础依赖版本，包括spring、lombok、junit。
 
+## 1.0.4
+
+升级基础依赖版本，包括spring、lombok、junit
+
 <!--
 
 ## 1.0.3

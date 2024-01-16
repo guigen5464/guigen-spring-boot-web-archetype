@@ -4,14 +4,19 @@
 
 To generate a new project from this archetype, type:
 
+### bash
+rm -rf spring-boot-archetype-example
 mvn archetype:generate \
     -DinteractiveMode=false \
     -DarchetypeGroupId=work.guigen.archetype \
     -DarchetypeArtifactId=guigen-spring-boot-web-archetype \
-    -DarchetypeVersion=1.0.0  \
+    -DarchetypeVersion=1.0.4  \
     -DgroupId=work.guigen.example  \
     -DartifactId=spring-boot-archetype-example  \
     -Dversion=1.0-SNAPSHOT
+
+### windows terminal(powershell好像有问题)
+
 
 ## Develop
 

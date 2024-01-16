@@ -16,7 +16,9 @@ pom.xml中增加注释的mysql和mybatis（未实现？）
 
 ## 1.0.4
 
-升级基础依赖版本，包括spring、lombok、junit
++ 升级基础依赖版本，包括spring、lombok、junit。
++ 添加.gitignore，mvn-install.cmd，mvn-deploy.cmd，README.md等4个文件
++ 添加slf4j的基础依赖
 
 <!--
 
@@ -27,14 +29,6 @@ pom.xml中增加注释的mysql和mybatis（未实现？）
 ## 1.1.0
 
 pom.xml中添加spring-boot-maven-plugin
-
-## 1.1.1
-
-在pom.xml中添加slf4j-api和slf4j-core的依赖
-
-## 1.1.2
-
-Add .gitignore and README.md into the example-project.
 
 -->
 

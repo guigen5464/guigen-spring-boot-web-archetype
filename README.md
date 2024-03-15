@@ -15,6 +15,16 @@ mvn archetype:generate \
     -DartifactId=spring-boot-archetype-example  \
     -Dversion=1.0-SNAPSHOT
 
+### idea
+
+archetype:
+
+    work.guigen.archetype:guigen-spring-boot-web-archetype
+
+version:
+
+    1.0.5
+
 ### windows terminal(powershell好像有问题)
 
 

@@ -22,7 +22,11 @@ pom.xml中增加注释的mysql和mybatis（未实现？）
 
 <!--
 
-## 1.0.3
+## 1.0.5
+
+模板中添加.gitkeep
+
+## ？？
 
 添加Dockerfile？
 

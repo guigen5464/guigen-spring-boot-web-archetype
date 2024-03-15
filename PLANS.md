@@ -20,6 +20,10 @@ pom.xml中增加注释的mysql和mybatis（未实现？）
 + 添加.gitignore，mvn-install.cmd，mvn-deploy.cmd，README.md等4个文件
 + 添加slf4j的基础依赖
 
+## 1.0.5
+
++ 升级spring版本
+
 <!--
 
 ## 1.0.5

@@ -10,7 +10,7 @@ mvn archetype:generate \
     -DinteractiveMode=false \
     -DarchetypeGroupId=work.guigen.archetype \
     -DarchetypeArtifactId=guigen-spring-boot-web-archetype \
-    -DarchetypeVersion=1.0.4  \
+    -DarchetypeVersion=1.0.5  \
     -DgroupId=work.guigen.example  \
     -DartifactId=spring-boot-archetype-example  \
     -Dversion=1.0-SNAPSHOT

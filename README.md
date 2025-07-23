@@ -10,7 +10,7 @@ mvn archetype:generate \
     -DinteractiveMode=false \
     -DarchetypeGroupId=work.guigen.archetype \
     -DarchetypeArtifactId=guigen-spring-boot-web-archetype \
-    -DarchetypeVersion=1.0.5  \
+    -DarchetypeVersion=1.0.6  \
     -DgroupId=work.guigen.example  \
     -DartifactId=spring-boot-archetype-example  \
     -Dversion=1.0-SNAPSHOT
@@ -23,7 +23,7 @@ archetype:
 
 version:
 
-    1.0.5
+    1.0.6
 
 ### windows terminal(powershell好像有问题)
 

@@ -24,6 +24,11 @@ pom.xml中增加注释的mysql和mybatis（未实现？）
 
 + 升级spring版本
 
+
+## 1.0.6
+
++ 增加Controller接口中的不同结果的示例接口
+
 <!--
 
 ## 1.0.5

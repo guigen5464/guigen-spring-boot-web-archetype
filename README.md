@@ -15,7 +15,7 @@ mvn archetype:generate \
     -DartifactId=spring-boot-archetype-example  \
     -Dversion=1.0-SNAPSHOT
 
-### idea
+### idea（演示）
 
 archetype:
 
@@ -36,8 +36,8 @@ version:
 
 ## References
 
-[maven-archetype-archetype](https://maven.apache.org/archetypes/maven-archetype-archetype/index.html)
-[maven-archetype-plugin](https://maven.apache.org/archetype/maven-archetype-plugin/index.html)
-[maven-assembly-configuration-file](https://maven.apache.org/components/plugins-archives/maven-assembly-plugin-LATEST/assembly-component.html)
++ [maven-archetype-archetype](https://maven.apache.org/archetypes/maven-archetype-archetype/index.html)
++ [maven-archetype-plugin](https://maven.apache.org/archetype/maven-archetype-plugin/index.html)
++ [maven-assembly-configuration-file](https://maven.apache.org/components/plugins-archives/maven-assembly-plugin-LATEST/assembly-component.html)
 + 官方项目（参考了一些地方，比如archetype-metadata.xml文件
   + https://github.com/apache/maven-archetype

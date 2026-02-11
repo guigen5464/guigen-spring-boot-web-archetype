@@ -8,9 +8,9 @@ To generate a new project from this archetype, type:
 rm -rf spring-boot-archetype-example
 mvn archetype:generate \
     -DinteractiveMode=false \
-    -DarchetypeGroupId=work.guigen.archetype \
+    -DarchetypeGroupId=work.guigen.projects \
     -DarchetypeArtifactId=guigen-spring-boot-web-archetype \
-    -DarchetypeVersion=1.0.6  \
+    -DarchetypeVersion=1.1.0  \
     -DgroupId=work.guigen.example  \
     -DartifactId=spring-boot-archetype-example  \
     -Dversion=1.0-SNAPSHOT
@@ -19,11 +19,11 @@ mvn archetype:generate \
 
 archetype:
 
-    work.guigen.archetype:guigen-spring-boot-web-archetype
+    work.guigen.projects:guigen-spring-boot-web-archetype
 
 version:
 
-    1.0.6
+    1.1.0
 
 ### windows terminal(powershell好像有问题)
 

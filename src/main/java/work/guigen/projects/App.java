@@ -1,4 +1,4 @@
-package work.guigen.archetype;
+package work.guigen.projects;
 
 /**
  * Hello world!

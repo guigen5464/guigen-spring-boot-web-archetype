@@ -2,32 +2,39 @@
 
 ## 1.0
 
-## 1.0.1
+### 1.0.1
 
 pom.xml中增加注释的mysql和mybatis（未实现？）
 
-## 1.0.2 
+### 1.0.2 
 
 添加注释过的guigen项目模块的依赖，升级spring版本
 
-## 1.0.3
+### 1.0.3
 
 升级基础依赖版本，包括spring、lombok、junit。
 
-## 1.0.4
+### 1.0.4
 
 + 升级基础依赖版本，包括spring、lombok、junit。
 + 添加.gitignore，mvn-install.cmd，mvn-deploy.cmd，README.md等4个文件
 + 添加slf4j的基础依赖
 
-## 1.0.5
+### 1.0.5
 
 + 升级spring版本
 
 
-## 1.0.6
+### 1.0.6
 
 + 增加Controller接口中的不同结果的示例接口
+
+## 1.1
+
+### 1.1.0
+
++ 修改groupId从 `work.guigen.projects` 改为 `work.guigen.projects`
++ 发布到maven中央仓库
 
 <!--
 

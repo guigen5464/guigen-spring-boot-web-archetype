@@ -4,14 +4,39 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>work.guigen.archetype</groupId>
+    <groupId>work.guigen.projects</groupId>
     <artifactId>guigen-spring-boot-web-archetype</artifactId>
-    <version>1.0.6</version>
+    <version>1.1.0</version>
     <packaging>maven-archetype</packaging>
 
-    <name>Archetype - guigen-spring-boot-web-archetype</name>
+    <!--    <name>Archetype - guigen-spring-boot-web-archetype</name>-->
+    <name>${project.groupId}:${project.artifactId}</name>
+    <description>上传maven中央仓库的测试项目</description>
+    <url>https://www.guigen.work/</url>
 
-    <url>https://www.guigen.work</url>
+    <licenses>
+        <license>
+            <name>The Apache License, Version 2.0</name>
+            <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
+        </license>
+    </licenses>
+
+    <developers>
+        <developer>
+            <name>guigen5464</name>
+            <email>guigen5464@outlook.com</email>
+            <organization>Guigen</organization>
+            <organizationUrl>https://www.guigen.work</organizationUrl>
+        </developer>
+    </developers>
+
+    <scm>
+        <connection>scm:git:https://gitee.com/guigen-projects/guigen-spring-boot-web-archetype.git</connection>
+        <developerConnection>scm:git:https://gitee.com/guigen-projects/guigen-spring-boot-web-archetype.git
+        </developerConnection>
+        <url>https://gitee.com/guigen-projects/guigen-spring-boot-web-archetype</url>
+        <tag>master</tag>
+    </scm>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -48,7 +73,63 @@
                     <useDefaultExcludes>false</useDefaultExcludes>
                 </configuration>
             </plugin>
+            <!-- To use the plugin goals in your POM or parent POM -->
+            <!-- https://mvnrepository.com/artifact/org.apache.maven.plugins/maven-deploy-plugin -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-deploy-plugin</artifactId>
+                <version>3.1.1</version>
+            </plugin>
+            <!--  ！！！注意安全问题。          -->
+            <!--  上传源码不是必要的,特别是在公司,发布的时候因为安全问题不应该上传源码          -->
+            <!--  上传源码          -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-source-plugin</artifactId>
+                <version>3.4.0</version>
+                <executions>
+                    <execution>
+                        <id>attach-sources</id>
+                        <goals>
+                            <goal>jar-no-fork</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+            <!-- 上传javadoc jar包           -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-javadoc-plugin</artifactId>
+                <version>3.12.0</version>
+                <executions>
+                    <execution>
+                        <id>attach-javadocs</id>
+                        <goals>
+                            <goal>jar</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-gpg-plugin</artifactId>
+                <version>3.2.8</version>
+                <executions>
+                    <execution>
+                        <id>sign-artifacts</id>
+                        <phase>verify</phase>
+                        <goals>
+                            <goal>sign</goal>
+                        </goals>
+                        <configuration>
+                            <!--                            <keyname>秘钥ID（可选）</keyname>-->
+                            <passphraseServerId>gpg-server</passphraseServerId>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
         </plugins>
+
         <pluginManagement><!-- lock down plugins versions to avoid using Maven defaults (may be moved to parent pom) -->
             <plugins>
                 <plugin>
@@ -127,6 +208,29 @@
         <!--      <version>${guigen.projects.version}</version>-->
         <!--    </dependency>-->
     </dependencies>
+
+    <profiles>
+        <profile>
+            <id>deploy-central</id>
+            <build>
+                <plugins>
+                    <!--            https://central.sonatype.org/publish/publish-portal-maven/#automatic-publishing-->
+                    <plugin>
+                        <groupId>org.sonatype.central</groupId>
+                        <artifactId>central-publishing-maven-plugin</artifactId>
+                        <version>0.9.0</version>
+                        <extensions>true</extensions>
+                        <configuration>
+                            <publishingServerId>maven-central-repo</publishingServerId>
+                            <!-- 发布到maven-central后会自动发布，要不然需要手动到中央仓库点发布                   -->
+                            <autoPublish>true</autoPublish>
+                            <!--                            <autoPublish>false</autoPublish>-->
+                        </configuration>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+    </profiles>
 
     <dependencyManagement>
         <dependencies>

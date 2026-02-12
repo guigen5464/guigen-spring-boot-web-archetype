@@ -36,6 +36,10 @@ pom.xml中增加注释的mysql和mybatis（未实现？）
 + 修改groupId从 `work.guigen.projects` 改为 `work.guigen.projects`
 + 发布到maven中央仓库
 
+### 1.1.1(开发中)
+
++ 修改项目描述
+
 <!--
 
 ## 1.0.5
